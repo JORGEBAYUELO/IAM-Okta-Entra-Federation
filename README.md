@@ -227,7 +227,3 @@ Test Maya through the same entry point in a separate fresh session. She still re
 Authentication, authorization, provisioning, and governance are separate responsibilities. This lab demonstrates that a user can authenticate to Microsoft yet be denied an application because the assignment is missing. It also shows why successful final access should be checked against the preceding log events: the original claim mismatch generated a warning even when the overall sign in completed.
 
 Preserving direct administrative access allowed federation changes to be tested without making the administrator dependent on the external trust. Exact claim names and careful account linking scope were central to getting clean, repeatable results.
-
-## Evidence and repository hygiene
-
-All 23 numbered evidence images are stored in `Images/` and referenced above. Screenshots document the observed lab state, not a production deployment. Redact public client IP addresses, personal account headers, and precise location data before publishing. Do not commit passwords, MFA enrollment QR codes, recovery codes, private keys, session cookies, or token values.
